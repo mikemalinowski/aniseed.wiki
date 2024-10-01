@@ -4,34 +4,34 @@ This area of the documentation is still to be completed. But there are some vide
 
 These will all be re-recorded before Aniseed comes out of Beta.
 
-# Part00 Installing Aniseed :
+# Part00 Installing Aniseed
 https://youtu.be/hMnltJR2OWE
 
-# Part01 The Principals Of Aniseed :
+# Part01 The Principals Of Aniseed
 https://youtu.be/krWXOA1ZJwA
 
-# Part02 Creating An Iterative Execution Stack :
+# Part02 Creating An Iterative Execution Stack
 https://youtu.be/xXWkc2qq0YU
 
-# Part03 Working With Joints PartA :
+# Part03 Working With Joints PartA
 https://youtu.be/tdYFYp4Ynvo
 
-# Part03 Working With Joints PartB :
+# Part03 Working With Joints PartB
 https://youtu.be/7ZX-4sF7-wk
 
-# Part04 Creating A Biped :
+# Part04 Creating A Biped
 https://youtu.be/Id81lMvX_RI
 
-# Part05 Modelling And Rigging Poses :
+# Part05 Modelling And Rigging Poses
 https://youtu.be/lawT3pwYmHs
 
-# Part06 Space Switches :
+# Part06 Space Switches
 https://youtu.be/Ms6fq9Sw11I
 
-# Part07 Saving And Loading Rigs :
+# Part07 Saving And Loading Rigs
 https://youtu.be/hnETOU7BY9g
 
-# Part08 Writing Your Own Components :
+# Part08 Writing Your Own Components
 https://youtu.be/QdxxNme4GhQ
 
 # Other Videos
