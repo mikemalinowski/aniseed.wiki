@@ -1,5 +1,0 @@
-* [Home]
-* [Aniseed]
-* [Installing]
-* [Launching]
-* [Getting Started]
