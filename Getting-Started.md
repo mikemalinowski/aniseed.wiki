@@ -1,6 +1,6 @@
 
 # Getting Started with Aniseed
-
+:beer:
 When you first launch Aniseed, it will look like the image shown below. This is what
 you will see when there is no rig present within the scene. 
 
